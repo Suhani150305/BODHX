@@ -1,0 +1,59 @@
+#root {
+  min-height: 100vh;
+}
+
+.landing {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stack-card {
+  width: min(640px, 100%);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 1rem;
+  padding: 2.5rem;
+  text-align: left;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+}
+
+.stack-card h1 {
+  margin-bottom: 1rem;
+  font-size: clamp(2rem, 4vw, 2.75rem);
+}
+
+.stack-card p {
+  line-height: 1.6;
+  margin: 0.75rem 0;
+}
+
+.env-callout {
+  margin: 1.5rem 0;
+  padding: 1.25rem;
+  border-radius: 0.75rem;
+  background: rgba(100, 108, 255, 0.15);
+  border: 1px solid rgba(100, 108, 255, 0.4);
+}
+
+.env-callout span {
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.75rem;
+  color: #cdd0ff;
+}
+
+.env-callout code {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+  word-break: break-all;
+}
+
+code {
+  background: rgba(0, 0, 0, 0.3);
+  padding: 0.15rem 0.4rem;
+  border-radius: 0.35rem;
+  font-size: 0.95rem;
+}
